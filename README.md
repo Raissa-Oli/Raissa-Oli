@@ -5,7 +5,7 @@
 
 ### Desenvolvedora Full Stack em formação 💜
 
-<img src="./assets/shinobu-profile.gif" width="800px" height="600px" bord-radius="3px" alt="Shinobu em tons de roxo"/>
+<img src="./assets/shinobu-profile.gif" width="800px" height="600px" alt="Shinobu em tons de roxo"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=C686DD&center=true&vCenter=true&width=650&lines=Desenvolvedora+em+forma%C3%A7%C3%A3o;Apaixonada+por+tecnologia;Aprendendo%2C+criando+e+evoluindo;Transformando+ideias+em+projetos" />
 
