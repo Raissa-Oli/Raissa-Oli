@@ -17,15 +17,15 @@
 
 ## 🦋 Sobre mim
 
-Olá! Sou a **Raissa**, estudante de tecnologia e desenvolvedora Web em formação.
+Olá! Sou a **Raissa**, estudante de Engenharia de Software e desenvolvedora Full Stack em formação.
 
 🎓 Ensino Médio concluído e formação técnica em Informática para Internet.
 
 💻 Tenho interesse em desenvolvimento Front-end e Back-end.
 
-🌱 Atualmente aprimorando meus conhecimentos em JavaScript, PHP e MySQL.
+🌱 Atualmente aprimorando meus conhecimentos em JavaScript, PHP, MySQL e C.
 
-🚀 Meu objetivo é me tornar uma excelente Desenvolvedora Full Stack, criando soluções criativas e funcionais.
+🚀 Meu objetivo é me tornar uma excelente Desenvolvedora Full Stack e de Software, criando soluções criativas e funcionais.
 
 ♡ Cada projeto é uma oportunidade de aprender algo novo e evoluir!
 
