@@ -1,16 +1,17 @@
-&#x20;\<div align="center">
+```markdown
+<div align="center">
 
 # 🦋 Olá, eu sou a Raissa! ♡
 
-### `Desenvolvedora Full Stack em formação` 💜
+### Desenvolvedora Full Stack em formação 💜
 
-\<img src="./assets/shinobu-profile.gif" width="100%" alt="Animação temática da Shinobu"/>
+<img src="./assets/shinobu-profile.gif" width="100%" alt="Shinobu em tons de roxo"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=C686DD&center=true&vCenter=true&width=650&lines=Desenvolvedora+em+forma%C3%A7%C3%A3o+%F0%9F%92%BB;Apaixonada+por+tecnologia+%F0%9F%A6%8B;Aprendendo%2C+criando+e+evoluindo+%E2%9C%A8;Transformando+ideias+em+projetos+%F0%9F%92%9C](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&duration=3000\&pause=1000\&color=C686DD\&center=true\&vCenter=true\&width=650\&lines=Desenvolvedora+em+forma%C3%A7%C3%A3o+%F0%9F%92%BB;Apaixonada+por+tecnologia+%F0%9F%A6%8B;Aprendendo%2C+criando+e+evoluindo+%E2%9C%A8;Transformando+ideias+em+projetos+%F0%9F%92%9C)" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=C686DD&center=true&vCenter=true&width=650&lines=Desenvolvedora+em+forma%C3%A7%C3%A3o;Apaixonada+por+tecnologia;Aprendendo%2C+criando+e+evoluindo;Transformando+ideias+em+projetos" />
 
-`✧ Code • Create • Learn • Repeat ✧`
+✧ Code • Create • Learn • Repeat ✧
 
-\</div>
+</div>
 
 ---
 
@@ -26,7 +27,7 @@ Olá! Sou a **Raissa**, estudante de tecnologia e desenvolvedora Web em formaç�
 
 🚀 Meu objetivo é me tornar uma excelente Desenvolvedora Full Stack, criando soluções criativas e funcionais.
 
-♡ Acredito que cada projeto é uma oportunidade de aprender algo novo e evoluir.
+♡ Cada projeto é uma oportunidade de aprender algo novo e evoluir!
 
 > 🌸 Aprender com dedicação, desenvolver com criatividade e evoluir todos os dias.
 
@@ -34,11 +35,21 @@ Olá! Sou a **Raissa**, estudante de tecnologia e desenvolvedora Web em formaç�
 
 ## 💌 Conecte-se comigo
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://www.linkedin.com/in/raissa-dos-santos-de-oliveira-71b919332/](https://www.linkedin.com/in/raissa-dos-santos-de-oliveira-71b919332/)"> \<img src="[https://img.shields.io/badge/LinkedIn-481F6F?style=for-the-badge&logo=linkedin&logoColor=F1EDF7](https://img.shields.io/badge/LinkedIn-481F6F?style=for-the-badge\&logo=linkedin\&logoColor=F1EDF7)"/> \</a> \<a href="[https://github.com/Raissa-Oli](https://github.com/Raissa-Oli)"> \<img src="[https://img.shields.io/badge/GitHub-2A123F?style=for-the-badge&logo=github&logoColor=F1EDF7](https://img.shields.io/badge/GitHub-2A123F?style=for-the-badge\&logo=github\&logoColor=F1EDF7)"/> \</a> \<a href="mailto\:raissadossantosdeoliveira1907\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-C686DD?style=for-the-badge&logo=gmail&logoColor=2A123F](https://img.shields.io/badge/Gmail-C686DD?style=for-the-badge\&logo=gmail\&logoColor=2A123F)"/> \</a>
+<a href="https://www.linkedin.com/in/raissa-dos-santos-de-oliveira-71b919332/">
+<img src="https://img.shields.io/badge/LinkedIn-481F6F?style=for-the-badge&logo=linkedin&logoColor=F1EDF7" />
+</a>
 
-\</div>
+<a href="https://github.com/Raissa-Oli">
+<img src="https://img.shields.io/badge/GitHub-2A123F?style=for-the-badge&logo=github&logoColor=F1EDF7" />
+</a>
+
+<a href="mailto:raissadossantosdeoliveira1907@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-C686DD?style=for-the-badge&logo=gmail&logoColor=2A123F" />
+</a>
+
+</div>
 
 ---
 
@@ -46,65 +57,80 @@ Olá! Sou a **Raissa**, estudante de tecnologia e desenvolvedora Web em formaç�
 
 ### 🌷 Front-end
 
-\<p> \<img src="[https://img.shields.io/badge/HTML5-481F6F?style=for-the-badge&logo=html5&logoColor=F1EDF7](https://img.shields.io/badge/HTML5-481F6F?style=for-the-badge\&logo=html5\&logoColor=F1EDF7)"/> \<img src="[https://img.shields.io/badge/CSS3-481F6F?style=for-the-badge&logo=css3&logoColor=F1EDF7](https://img.shields.io/badge/CSS3-481F6F?style=for-the-badge\&logo=css3\&logoColor=F1EDF7)"/> \<img src="[https://img.shields.io/badge/JavaScript-481F6F?style=for-the-badge&logo=javascript&logoColor=F1EDF7](https://img.shields.io/badge/JavaScript-481F6F?style=for-the-badge\&logo=javascript\&logoColor=F1EDF7)"/> \</p>
+<div>
+<img src="https://img.shields.io/badge/HTML5-481F6F?style=for-the-badge&logo=html5&logoColor=F1EDF7"/>
+<img src="https://img.shields.io/badge/CSS3-481F6F?style=for-the-badge&logo=css3&logoColor=F1EDF7"/>
+<img src="https://img.shields.io/badge/JavaScript-481F6F?style=for-the-badge&logo=javascript&logoColor=F1EDF7"/>
+</div>
 
 ### 💜 Back-end
 
-\<p> \<img src="[https://img.shields.io/badge/PHP-481F6F?style=for-the-badge&logo=php&logoColor=F1EDF7](https://img.shields.io/badge/PHP-481F6F?style=for-the-badge\&logo=php\&logoColor=F1EDF7)"/> \<img src="[https://img.shields.io/badge/C-481F6F?style=for-the-badge&logo=c&logoColor=F1EDF7](https://img.shields.io/badge/C-481F6F?style=for-the-badge\&logo=c\&logoColor=F1EDF7)"/> \</p>
+<div>
+<img src="https://img.shields.io/badge/PHP-481F6F?style=for-the-badge&logo=php&logoColor=F1EDF7"/>
+<img src="https://img.shields.io/badge/C-481F6F?style=for-the-badge&logo=c&logoColor=F1EDF7"/>
+</div>
 
 ### 🗄️ Banco de Dados
 
-\<p> \<img src="[https://img.shields.io/badge/MySQL-481F6F?style=for-the-badge&logo=mysql&logoColor=F1EDF7](https://img.shields.io/badge/MySQL-481F6F?style=for-the-badge\&logo=mysql\&logoColor=F1EDF7)"/> \</p>
+<img src="https://img.shields.io/badge/MySQL-481F6F?style=for-the-badge&logo=mysql&logoColor=F1EDF7"/>
 
 ### 🛠️ Ferramentas
 
-\<p> \<img src="[https://img.shields.io/badge/Git-481F6F?style=for-the-badge&logo=git&logoColor=F1EDF7](https://img.shields.io/badge/Git-481F6F?style=for-the-badge\&logo=git\&logoColor=F1EDF7)"/> \<img src="[https://img.shields.io/badge/GitHub-481F6F?style=for-the-badge&logo=github&logoColor=F1EDF7](https://img.shields.io/badge/GitHub-481F6F?style=for-the-badge\&logo=github\&logoColor=F1EDF7)"/> \<img src="[https://img.shields.io/badge/VS_Code-481F6F?style=for-the-badge&logo=visualstudiocode&logoColor=F1EDF7](https://img.shields.io/badge/VS_Code-481F6F?style=for-the-badge\&logo=visualstudiocode\&logoColor=F1EDF7)"/> \</p>
+<div>
+<img src="https://img.shields.io/badge/Git-481F6F?style=for-the-badge&logo=git&logoColor=F1EDF7"/>
+<img src="https://img.shields.io/badge/GitHub-481F6F?style=for-the-badge&logo=github&logoColor=F1EDF7"/>
+<img src="https://img.shields.io/badge/VS_Code-481F6F?style=for-the-badge&logo=visualstudiocode&logoColor=F1EDF7"/>
+</div>
 
 ---
 
 ## 🌱 Atualmente estudando
 
-- [ ] JavaScript
-- [ ] PHP
-- [ ] MySQL e Banco de Dados
-- [ ] Programação Orientada a Objetos
-- [ ] APIs
-- [ ] Desenvolvimento Back-end
-- [ ] Desenvolvimento Full Stack
+- JavaScript
+- PHP
+- MySQL e Banco de Dados
+- Programação Orientada a Objetos
+- APIs
+- Desenvolvimento Back-end
+- Desenvolvimento Full Stack
 
 ---
 
-## ✨ GitHub Analytics
+## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165em" src="[https://github-readme-stats.vercel.app/api?username=Raissa-Oli&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=2A123F&title_color=C686DD&icon_color=9C8EB9&text_color=F1EDF7](https://github-readme-stats.vercel.app/api?username=Raissa-Oli\&show_icons=true\&include_all_commits=true\&count_private=true\&hide_border=true\&bg_color=2A123F\&title_color=C686DD\&icon_color=9C8EB9\&text_color=F1EDF7)"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Raissa-Oli&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=2A123F&title_color=C686DD&icon_color=9C8EB9&text_color=F1EDF7" />
 
-\<img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Raissa-Oli&layout=compact&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7](https://github-readme-stats.vercel.app/api/top-langs/?username=Raissa-Oli\&layout=compact\&hide_border=true\&bg_color=2A123F\&title_color=C686DD\&text_color=F1EDF7)"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raissa-Oli&layout=compact&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7" />
 
-\</div>
+</div>
 
 ---
 
 ## 🦋 Minha jornada de contribuições
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://streak-stats.demolab.com?user=Raissa-Oli&hide_border=true&background=2A123F&ring=C686DD&fire=C686DD&currStreakLabel=F1EDF7&sideLabels=9C8EB9&dates=9C8EB9&currStreakNum=F1EDF7&sideNums=F1EDF7](https://streak-stats.demolab.com?user=Raissa-Oli\&hide_border=true\&background=2A123F\&ring=C686DD\&fire=C686DD\&currStreakLabel=F1EDF7\&sideLabels=9C8EB9\&dates=9C8EB9\&currStreakNum=F1EDF7\&sideNums=F1EDF7)"/>
+<img src="https://streak-stats.demolab.com?user=Raissa-Oli&hide_border=true&background=2A123F&ring=C686DD&fire=C686DD&currStreakLabel=F1EDF7&sideLabels=9C8EB9&dates=9C8EB9&currStreakNum=F1EDF7&sideNums=F1EDF7" />
 
-\</div>
+</div>
 
 ---
 
 ## 🐈‍⬛ Projetos em destaque
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Raissa-Oli](https://github.com/Raissa-Oli)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli&repo=projeto-social&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7&icon_color=9C8EB9](https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli\&repo=projeto-social\&hide_border=true\&bg_color=2A123F\&title_color=C686DD\&text_color=F1EDF7\&icon_color=9C8EB9)"/> \</a>
+<a href="https://github.com/Raissa-Oli/projeto-social">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli&repo=projeto-social&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7&icon_color=9C8EB9" />
+</a>
 
-\<a href="[https://github.com/Raissa-Oli](https://github.com/Raissa-Oli)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli&repo=projeto-cordel&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7&icon_color=9C8EB9](https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli\&repo=projeto-cordel\&hide_border=true\&bg_color=2A123F\&title_color=C686DD\&text_color=F1EDF7\&icon_color=9C8EB9)"/> \</a>
+<a href="https://github.com/Raissa-Oli/projeto-cordel">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli&repo=projeto-cordel&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7&icon_color=9C8EB9" />
+</a>
 
-\</div>
+</div>
 
 ---
 
@@ -122,20 +148,21 @@ Olá! Sou a **Raissa**, estudante de tecnologia e desenvolvedora Web em formaç�
 
 ---
 
-\<div align="center">
+## 🌸 Um pouquinho de inspiração!
 
-### 🌸 Um pouquinho de inspiração!
+<div align="center">
 
 *"Não importa o quão devagar você vá, desde que não pare."*
 
 🦋 **Sempre aprendendo. Sempre construindo. Sempre evoluindo.** ♡
 
-\<img src="[https://komarev.com/ghpvc/?username=Raissa-Oli&label=VISITAS+AO+PERFIL&color=481F6F&style=for-the-badge](https://komarev.com/ghpvc/?username=Raissa-Oli\&label=VISITAS+AO+PERFIL\&color=481F6F\&style=for-the-badge)"/>
+<img src="https://komarev.com/ghpvc/?username=Raissa-Oli&label=VISITAS+AO+PERFIL&color=481F6F&style=for-the-badge"/>
 
-\</div>
+</div>
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2A123F,30:481F6F,70\:C686DD,100:9C8EB9&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2A123F,30:481F6F,70\:C686DD,100:9C8EB9\&height=120\&section=footer)"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A123F,30:481F6F,70:C686DD,100:9C8EB9&height=120&section=footer" width="100%"/>
 
-\</div>
+</div>
+```
