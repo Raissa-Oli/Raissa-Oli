@@ -1,4 +1,4 @@
-```markdown
+markdown
 <div align="center">
 
 # 🦋 Olá, eu sou a Raissa! ♡
@@ -165,4 +165,4 @@ Olá! Sou a **Raissa**, estudante de tecnologia e desenvolvedora Web em formaç�
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A123F,30:481F6F,70:C686DD,100:9C8EB9&height=120&section=footer" width="100%"/>
 
 </div>
-```
+
