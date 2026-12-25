@@ -1,21 +1,15 @@
 
 <div align="center">
 
-<img src="./assets/shinobu-banner.gif" width="100%" alt="Shinobu Kocho - Banner animado"/>
+<img src="./assets/shinobu-banner-suave.gif" width="100%" alt="Shinobu Kocho - Banner animado"/>
 
-# 🦋 Olá, eu sou a Raissa!
+# 🦋 Olá, eu sou a Raissa! ♡
 
 ### Desenvolvedora Full Stack em formação 💜
 
-`Code` • `Build` • `Learn` • `Repeat`
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=C686DD&center=true&vCenter=true&width=650&lines=Desenvolvedora+em+forma%C3%A7%C3%A3o;Apaixonada+por+tecnologia;Aprendendo%2C+criando+e+evoluindo;Transformando+ideias+em+projetos"/>
 
-<br/>
-
-<img src="https://img.shields.io/badge/Focus-Software%20Development-481F6F?style=flat-square"/>
-<img src="https://img.shields.io/badge/Interest-Full%20Stack-C686DD?style=flat-square"/>
-<img src="https://img.shields.io/badge/Mindset-Learn%20%26%20Build-9C8EB9?style=flat-square"/>
+✧ Code • Create • Learn • Repeat ✧
 
 </div>
 
@@ -25,56 +19,98 @@
 
 Olá! Sou a **Raissa**, estudante de Engenharia de Software e desenvolvedora Full Stack em formação.
 
-Tenho interesse em transformar ideias em aplicações funcionais, explorando tanto o desenvolvimento Front-end quanto Back-end.
-
 - 🎓 Ensino Médio concluído e formação técnica em Informática para Internet.
-- 💻 Interesse em desenvolvimento de software e aplicações web.
+- 💻 Tenho interesse em desenvolvimento Front-end e Back-end.
 - 🌱 Atualmente aprimorando meus conhecimentos em JavaScript, PHP, MySQL e C.
-- 🚀 Meu objetivo é me tornar uma excelente desenvolvedora Full Stack e atuar profissionalmente na área de tecnologia.
+- 🚀 Meu objetivo é me tornar uma excelente Desenvolvedora Full Stack e de Software.
 
 > 🌸 Aprender com dedicação, desenvolver com criatividade e evoluir todos os dias.
 
 ---
 
-## 🛠️ Tech Stack
-
-### 🌷 Languages & Markup
+## 💌 Conecte-se comigo
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,php,c&theme=dark"/>
+
+<a href="https://www.linkedin.com/in/raissa-dos-santos-de-oliveira-71b919332/">
+<img src="https://img.shields.io/badge/LinkedIn-481F6F?style=for-the-badge&logo=linkedin&logoColor=F1EDF7"/>
+</a>
+
+<a href="https://github.com/Raissa-Oli">
+<img src="https://img.shields.io/badge/GitHub-2A123F?style=for-the-badge&logo=github&logoColor=F1EDF7"/>
+</a>
+
+<a href="mailto:raissadossantosdeoliveira1907@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-C686DD?style=for-the-badge&logo=gmail&logoColor=2A123F"/>
+</a>
+
 </div>
 
-**Conhecimentos:** HTML5 · CSS3 · JavaScript · PHP · C
+---
 
-### 💜 Database
+## 🧸 Tecnologias & Ferramentas
+
+### 🌷 Front-end
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+</div>
+
+### 💜 Back-end
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=php,c&theme=dark"/>
+</div>
+
+### 🗄️ Banco de Dados
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
 </div>
 
-**Conhecimentos:** MySQL · Banco de Dados · Consultas SQL
-
-### ⚙️ IDEs & Developer Tools
+### 🛠️ Ferramentas
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 </div>
-
-**Ferramentas:** Visual Studio Code · Git · GitHub
-
-### 🧩 Technical Foundations
-
-- Lógica de Programação
-- Programação Orientada a Objetos
-- Desenvolvimento Web
-- Responsividade
-- Banco de Dados
-- Versionamento de código
-- Resolução de problemas
 
 ---
 
-## 💻 Featured Projects
+## 🌱 Atualmente estudando
+
+- JavaScript
+- PHP
+- MySQL e Banco de Dados
+- Programação Orientada a Objetos
+- APIs
+- Desenvolvimento Back-end
+- Desenvolvimento Full Stack
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Raissa-Oli&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=2A123F&title_color=C686DD&icon_color=9C8EB9&text_color=F1EDF7"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raissa-Oli&layout=compact&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7"/>
+
+</div>
+
+---
+
+## 🦋 Minha jornada de contribuições
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Raissa-Oli&hide_border=true&background=2A123F&ring=C686DD&fire=C686DD&currStreakLabel=F1EDF7&sideLabels=9C8EB9&dates=9C8EB9&currStreakNum=F1EDF7&sideNums=F1EDF7"/>
+
+</div>
+
+---
+
+## 🐈‍⬛ Projetos em destaque
 
 <div align="center">
 
@@ -88,89 +124,34 @@ Tenho interesse em transformar ideias em aplicações funcionais, explorando tan
 
 </div>
 
-### 🌐 Projeto Social
+---
 
-Página web com navegação entre diferentes redes sociais, desenvolvida com HTML e CSS.
+## 🎀 Meus objetivos
 
-### 📜 Cordel Moderno
-
-Projeto de desenvolvimento web que explora imagens de fundo, efeitos visuais e responsividade.
+- [x] Aprender HTML e CSS
+- [x] Conhecer Git e GitHub
+- [ ] Dominar JavaScript
+- [ ] Aprofundar conhecimentos em PHP
+- [ ] Aprender frameworks modernos
+- [ ] Desenvolver aplicações completas
+- [ ] Trabalhar com APIs
+- [ ] Criar projetos Full Stack
+- [ ] Conquistar minha primeira oportunidade na área de tecnologia
 
 ---
 
-## 📊 GitHub Analytics
+## 🌸 Um pouquinho de inspiração!
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Raissa-Oli&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=2A123F&title_color=C686DD&icon_color=9C8EB9&text_color=F1EDF7"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raissa-Oli&layout=compact&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7"/>
-
-<br/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=Raissa-Oli&hide_border=true&background=2A123F&ring=C686DD&fire=C686DD&currStreakLabel=F1EDF7&sideLabels=9C8EB9&dates=9C8EB9&currStreakNum=F1EDF7&sideNums=F1EDF7"/>
-
-</div>
-
----
-
-## 🌱 Currently Learning
-
-- [ ] JavaScript
-- [ ] PHP e desenvolvimento Back-end
-- [ ] MySQL e modelagem de dados
-- [ ] Programação Orientada a Objetos
-- [ ] APIs e integração de sistemas
-- [ ] Frameworks modernos
-- [ ] Desenvolvimento Full Stack
-
----
-
-## 🎯 My Goals
-
-- [x] Concluir o Ensino Médio.
-- [x] Concluir a formação técnica em Informática para Internet.
-- [x] Aprender HTML e CSS.
-- [x] Iniciar minha jornada com Git e GitHub.
-- [ ] Desenvolver aplicações completas.
-- [ ] Aprimorar minhas habilidades Full Stack.
-- [ ] Contribuir com projetos Open Source.
-- [ ] Conquistar minha primeira oportunidade profissional em tecnologia.
-
----
-
-## 💌 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/raissa-dos-santos-de-oliveira-71b919332/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-481F6F?style=for-the-badge&logo=linkedin&logoColor=F1EDF7"/>
-</a>
-
-<a href="https://github.com/Raissa-Oli">
-<img src="https://img.shields.io/badge/GitHub-Repositories-2A123F?style=for-the-badge&logo=github&logoColor=F1EDF7"/>
-</a>
-
-<a href="mailto:raissadossantosdeoliveira1907@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-C686DD?style=for-the-badge&logo=gmail&logoColor=2A123F"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 🦋 Always Learning, Always Growing
 
 *"Não importa o quão devagar você vá, desde que não pare."*
 
-**Sempre aprendendo. Sempre construindo. Sempre evoluindo.** ♡
+🦋 **Sempre aprendendo. Sempre construindo. Sempre evoluindo.** ♡
 
-<img src="https://komarev.com/ghpvc/?username=Raissa-Oli&label=PROFILE+VIEWS&color=481F6F&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=Raissa-Oli&label=VISITAS+AO+PERFIL&color=481F6F&style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A123F,30:481F6F,70:C686DD,100:9C8EB9&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A123F,30:481F6F,70:C686DD,100:9C8EB9&height=120&section=footer" width="100%"/>
 
 </div>
