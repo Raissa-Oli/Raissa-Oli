@@ -1,7 +1,20 @@
 
-<div align="center">
 
-<img src="./assets/shinobu-banner-suave.gif" width="100%" alt="Shinobu Kocho - Banner animado"/>
+<div align="center">
+  <img
+    src="./assets/shinobu-banner-github.png"
+    width="100%"
+    alt="Shinobu Kocho - Banner do perfil"
+  />
+</div>
+
+<h1 align="center">
+  🦋 Olá, eu sou a Raissa! ♡
+</h1>
+
+<h3 align="center">
+  Desenvolvedora Full Stack em formação 💜
+</h3>
 
 # 🦋 Olá, eu sou a Raissa! ♡
 
