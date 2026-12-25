@@ -47,19 +47,20 @@
 
 ---
 
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
 <img
-  src="https://github-readme-stats.vercel.app/api?username=Raissa-Oli&show_icons=true&theme=midnight-purple"
-  height="165"
+  src="https://github-stats-extended.vercel.app/api?username=Raissa-Oli&show_icons=true&theme=midnight-purple"
+  height="180"
   alt="Estatísticas do GitHub"
 />
 
 <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raissa-Oli&layout=compact&theme=midnight-purple"
-  height="165"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Raissa-Oli&layout=compact&theme=midnight-purple"
+  height="180"
   alt="Linguagens mais utilizadas"
 />
 
