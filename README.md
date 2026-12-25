@@ -30,37 +30,37 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,php,c,mysql,git,github,vscode" />
 </div>
 
+
 ## 🦋 Projetos
 
 <div align="center">
-  <a href="https://github.com/Raissa-Oli/projeto-social">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli&repo=projeto-social&theme=midnight-purple" />
-  </a>
-  <a href="https://github.com/Raissa-Oli/projeto-cordel">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli&repo=projeto-cordel&theme=midnight-purple" />
-  </a>
-</div>
 
-## 📊 GitHub Stats
+<a href="https://github.com/Raissa-Oli/projeto-social">
+  <img src="https://img.shields.io/badge/Projeto%20Social-481F6F?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Raissa-Oli&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raissa-Oli&layout=compact&theme=midnight-purple"/>
-</div>
+<a href="https://github.com/Raissa-Oli/projeto-cordel">
+  <img src="https://img.shields.io/badge/Projeto%20Cordel-9C8EB9?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-## 📫 Conecte-se comigo
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/raissa-dos-santos-de-oliveira-71b919332/">
-    <img src="https://img.shields.io/badge/LinkedIn-481F6F?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:raissadossantosdeoliveira1907@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-9C8EB9?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
 </div>
 
 ---
 
+## 📊 GitHub Stats
+
 <div align="center">
-  <i>“A jornada de mil linhas de código começa com um primeiro commit.”</i> 🦋
+
+<img
+  src="https://github-readme-stats.vercel.app/api?username=Raissa-Oli&show_icons=true&theme=midnight-purple"
+  height="165"
+  alt="Estatísticas do GitHub"
+/>
+
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raissa-Oli&layout=compact&theme=midnight-purple"
+  height="165"
+  alt="Linguagens mais utilizadas"
+/>
+
 </div>
