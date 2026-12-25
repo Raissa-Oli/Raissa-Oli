@@ -1,15 +1,15 @@
 
 <div align="center">
 
-<img src="./assets/shinobu-profile.gif" width="750" alt="Shinobu Kocho"/>
+<img src="./assets/shinobu-banner.gif" width="100%" alt="Shinobu Kocho - Banner animado"/>
 
-# 🦋 Olá, eu sou a Raissa! 
+# 🦋 Olá, eu sou a Raissa!
 
-### Desenvolvedora Full Stack em formação
+### Desenvolvedora Full Stack em formação 💜
 
 `Code` • `Build` • `Learn` • `Repeat`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=C686DD&center=true&vCenter=true&width=600&lines=Desenvolvedora+Full+Stack+em+forma%C3%A7%C3%A3o;Apaixonada+por+tecnologia;Transformando+ideias+em+c%C3%B3digo;Sempre+aprendendo+algo+novo!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=C686DD&center=true&vCenter=true&width=650&lines=Desenvolvedora+em+forma%C3%A7%C3%A3o;Apaixonada+por+tecnologia;Aprendendo%2C+criando+e+evoluindo;Transformando+ideias+em+projetos"/>
 
 <br/>
 
@@ -30,9 +30,9 @@ Tenho interesse em transformar ideias em aplicações funcionais, explorando tan
 - 🎓 Ensino Médio concluído e formação técnica em Informática para Internet.
 - 💻 Interesse em desenvolvimento de software e aplicações web.
 - 🌱 Atualmente aprimorando meus conhecimentos em JavaScript, PHP, MySQL e C.
-- 🚀 Objetivo: tornar-me uma excelente desenvolvedora Full Stack e atuar profissionalmente na área de tecnologia.
+- 🚀 Meu objetivo é me tornar uma excelente desenvolvedora Full Stack e atuar profissionalmente na área de tecnologia.
 
-> "A evolução acontece quando transformamos curiosidade em conhecimento e conhecimento em projetos."
+> 🌸 Aprender com dedicação, desenvolver com criatividade e evoluir todos os dias.
 
 ---
 
@@ -41,9 +41,7 @@ Tenho interesse em transformar ideias em aplicações funcionais, explorando tan
 ### 🌷 Languages & Markup
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,php,c&theme=dark" />
-
+<img src="https://skillicons.dev/icons?i=html,css,js,php,c&theme=dark"/>
 </div>
 
 **Conhecimentos:** HTML5 · CSS3 · JavaScript · PHP · C
@@ -51,9 +49,7 @@ Tenho interesse em transformar ideias em aplicações funcionais, explorando tan
 ### 💜 Database
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
 </div>
 
 **Conhecimentos:** MySQL · Banco de Dados · Consultas SQL
@@ -61,9 +57,7 @@ Tenho interesse em transformar ideias em aplicações funcionais, explorando tan
 ### ⚙️ IDEs & Developer Tools
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
-
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark"/>
 </div>
 
 **Ferramentas:** Visual Studio Code · Git · GitHub
@@ -73,7 +67,6 @@ Tenho interesse em transformar ideias em aplicações funcionais, explorando tan
 - Lógica de Programação
 - Programação Orientada a Objetos
 - Desenvolvimento Web
-- Estruturação de páginas
 - Responsividade
 - Banco de Dados
 - Versionamento de código
@@ -86,20 +79,22 @@ Tenho interesse em transformar ideias em aplicações funcionais, explorando tan
 <div align="center">
 
 <a href="https://github.com/Raissa-Oli/projeto-social">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli&repo=projeto-social&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7&icon_color=9C8EB9" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli&repo=projeto-social&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7&icon_color=9C8EB9"/>
 </a>
 
 <a href="https://github.com/Raissa-Oli/projeto-cordel">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli&repo=projeto-cordel&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7&icon_color=9C8EB9" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Raissa-Oli&repo=projeto-cordel&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7&icon_color=9C8EB9"/>
 </a>
 
 </div>
 
 ### 🌐 Projeto Social
-Desenvolvimento de uma página web com navegação entre diferentes redes sociais utilizando HTML e CSS.
+
+Página web com navegação entre diferentes redes sociais, desenvolvida com HTML e CSS.
 
 ### 📜 Cordel Moderno
-Projeto de desenvolvimento web explorando efeitos visuais, imagens de fundo e responsividade.
+
+Projeto de desenvolvimento web que explora imagens de fundo, efeitos visuais e responsividade.
 
 ---
 
@@ -107,9 +102,9 @@ Projeto de desenvolvimento web explorando efeitos visuais, imagens de fundo e re
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Raissa-Oli&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=2A123F&title_color=C686DD&icon_color=9C8EB9&text_color=F1EDF7" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Raissa-Oli&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=2A123F&title_color=C686DD&icon_color=9C8EB9&text_color=F1EDF7"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raissa-Oli&layout=compact&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raissa-Oli&layout=compact&hide_border=true&bg_color=2A123F&title_color=C686DD&text_color=F1EDF7"/>
 
 <br/>
 
@@ -121,7 +116,7 @@ Projeto de desenvolvimento web explorando efeitos visuais, imagens de fundo e re
 
 ## 🌱 Currently Learning
 
-- [ ] JavaScript avançado
+- [ ] JavaScript
 - [ ] PHP e desenvolvimento Back-end
 - [ ] MySQL e modelagem de dados
 - [ ] Programação Orientada a Objetos
@@ -168,7 +163,9 @@ Projeto de desenvolvimento web explorando efeitos visuais, imagens de fundo e re
 
 ### 🦋 Always Learning, Always Growing
 
-*"A força não está apenas no que sabemos, mas na vontade de continuar aprendendo."*
+*"Não importa o quão devagar você vá, desde que não pare."*
+
+**Sempre aprendendo. Sempre construindo. Sempre evoluindo.** ♡
 
 <img src="https://komarev.com/ghpvc/?username=Raissa-Oli&label=PROFILE+VIEWS&color=481F6F&style=for-the-badge"/>
 
