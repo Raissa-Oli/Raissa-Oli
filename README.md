@@ -2,7 +2,7 @@
 <!-- BANNER DA SHINOBU -->
 <div align="center">
   <img
-    src="./assets/shinobu-banner-wide.png"
+    src="./assets/Jardim de Wisterias sob a Lua Roxa.png"
     width="100%"
     alt="Shinobu Kocho - Banner"
   />
